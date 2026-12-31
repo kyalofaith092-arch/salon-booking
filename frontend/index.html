@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faith’s Salon Booking Website</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1F1626; background: #FCF9FB; line-height: 1.55">
+
+<header style="border-bottom: 1px solid #E7DAE2; background: #FFFFFF">
+<div style="max-width: 1180px; margin: 0 auto; padding: 18px 32px; display: flex; align-items: center; justify-content: space-between; gap: 24px">
+<a href="#top" style="font-family: Fraunces, Georgia, serif; font-size: 24px; font-weight: 600; color: #6A2C70">Faith’s Salon Booking Website</a>
+<nav class="navlinks" style="display: flex; gap: 32px; font-size: 15px; font-weight: 500; color: #5C4F64">
+<a href="#how">How it works</a>
+<a href="#salonists">Find a salonist</a>
+<a href="#join">For salonists</a>
+</nav>
+<a href="#signin" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 999px; background: #6A2C70; color: #FFFFFF; font-size: 15px; font-weight: 600">Sign in</a>
+</div>
+</header>
+
+<section id="top" style="max-width: 1180px; margin: 0 auto; padding: 72px 32px 80px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 1 1 460px; display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #6A2C70">Clients and salonists, connected</p>
+<h1 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 500; font-size: 60px; line-height: 1.08; letter-spacing: -0.01em">Find a trusted salonist near you.</h1>
+<p style="margin: 0; font-size: 18px; color: #5C4F64; max-width: 520px">Faith’s Salon Booking Website brings clients and independent salonists together. Browse salonists by location, see their styles and services, then book and message them in one place.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; max-width: 540px">
+<div style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 6px"><label for="where" style="font-size: 14px; font-weight: 500">Where are you?</label><input id="where" type="text" placeholder="Town or area" style="min-height: 52px; padding: 0 16px; border: 1.5px solid #CDBBC8; border-radius: 12px; font-size: 16px; background: #FFFFFF; color: #1F1626"></div>
+<div style="display: flex; align-items: flex-end"><a href="#salonists" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; border-radius: 12px; background: #4F1F54; color: #FFFFFF; font-weight: 600">Find salonists</a></div>
+</div>
+<p style="margin: 0; font-size: 14px; color: #5C4F64">Sign in to see contact numbers and book.</p>
+</div>
+
+<div id="signin" style="flex: 1 1 340px; max-width: 440px; background: #FFFFFF; border: 1px solid #E7DAE2; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 500; font-size: 28px">Sign in</h2>
+<div style="display: flex; gap: 8px; padding: 4px; background: #F3E4EC; border-radius: 999px">
+<button type="button" aria-pressed="true" style="flex: 1; min-height: 44px; border: 0; border-radius: 999px; background: #6A2C70; color: #FFFFFF; font-size: 15px; font-weight: 600; cursor: pointer">I'm a client</button>
+<button type="button" aria-pressed="false" style="flex: 1; min-height: 44px; border: 0; border-radius: 999px; background: transparent; color: #4F1F54; font-size: 15px; font-weight: 600; cursor: pointer">I'm a salonist</button>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="email" style="font-size: 14px; font-weight: 500">Email</label><input id="email" type="email" placeholder="you@example.com" style="min-height: 48px; padding: 0 14px; border: 1.5px solid #CDBBC8; border-radius: 12px; font-size: 16px; background: #FFFFFF; color: #1F1626"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="password" style="font-size: 14px; font-weight: 500">Password</label><input id="password" type="password" placeholder="Your password" style="min-height: 48px; padding: 0 14px; border: 1.5px solid #CDBBC8; border-radius: 12px; font-size: 16px; background: #FFFFFF; color: #1F1626"></div>
+<button type="button" style="min-height: 52px; border: 0; border-radius: 12px; background: #6A2C70; color: #FFFFFF; font-size: 16px; font-weight: 600; cursor: pointer">Sign in</button>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-size: 14px">
+<a href="#" style="color: #4F1F54; font-weight: 500">Forgot password?</a>
+<span style="color: #5C4F64">New here? <a href="#join" style="color: #4F1F54; font-weight: 600; text-decoration: underline">Create an account</a></span>
+</div>
+</div>
+</section>
+
+<section id="how" style="background: #FFFFFF; border-top: 1px solid #E7DAE2; border-bottom: 1px solid #E7DAE2">
+<div style="max-width: 1180px; margin: 0 auto; padding: 88px 32px; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 640px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #6A2C70">How it works</p>
+<h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 500; font-size: 40px; line-height: 1.15; color: #1F1626">Three steps from searching to sitting in the chair.</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 10px"><span style="font-family: Fraunces, Georgia, serif; font-size: 40px; color: #6A2C70">1</span><h3 style="margin: 0; font-size: 18px; font-weight: 600">Find a salonist</h3><p style="margin: 0; font-size: 15px; color: #5C4F64">Search by location and browse each salonist's styles, services and gallery.</p></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><span style="font-family: Fraunces, Georgia, serif; font-size: 40px; color: #6A2C70">2</span><h3 style="margin: 0; font-size: 18px; font-weight: 600">Connect</h3><p style="margin: 0; font-size: 15px; color: #5C4F64">Sign in to see their contact number, message them and ask about your look.</p></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><span style="font-family: Fraunces, Georgia, serif; font-size: 40px; color: #6A2C70">3</span><h3 style="margin: 0; font-size: 18px; font-weight: 600">Book your appointment</h3><p style="margin: 0; font-size: 15px; color: #5C4F64">Choose a time that works, get a confirmation and reminders before you go.</p></div>
+</div>
+</div>
+</section>
+
+<section id="salonists" style="max-width: 1180px; margin: 0 auto; padding: 88px 32px; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 640px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #6A2C70">Salonists</p>
+<h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 500; font-size: 40px; line-height: 1.15; color: #1F1626">Meet the salonists on Faith’s Salon Booking Website.</h2>
+</div>
+<a href="#signin" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; border-radius: 999px; background: #4F1F54; color: #FFFFFF; font-weight: 600">Sign in to see all</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px">
+<div style="background: #FFFFFF; border: 1px solid #E7DAE2; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center; gap: 14px"><div style="width: 56px; height: 56px; border-radius: 50%; background: #D9B8CB; color: #3A1740; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 600">[PHOTO]</div><div><h3 style="margin: 0; font-size: 18px; font-weight: 600">[SALONIST NAME]</h3><p style="margin: 2px 0 0; display: flex; align-items: center; gap: 6px; font-size: 14px; color: #5C4F64"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5C4F64" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>[LOCATION]</p></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 4px 12px; border-radius: 999px; background: #F3E4EC; color: #4F1F54; font-size: 13px; font-weight: 500">[SERVICE]</span><span style="padding: 4px 12px; border-radius: 999px; background: #F3E4EC; color: #4F1F54; font-size: 13px; font-weight: 500">[SERVICE]</span></div>
+<p style="margin: 0; font-size: 14px; color: #5C4F64">Contact number shown after you sign in.</p>
+<a href="#signin" style="display: inline-flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 12px; border: 1.5px solid #6A2C70; color: #6A2C70; font-weight: 600">View profile</a>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E7DAE2; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center; gap: 14px"><div style="width: 56px; height: 56px; border-radius: 50%; background: #D9B8CB; color: #3A1740; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 600">[PHOTO]</div><div><h3 style="margin: 0; font-size: 18px; font-weight: 600">[SALONIST NAME]</h3><p style="margin: 2px 0 0; display: flex; align-items: center; gap: 6px; font-size: 14px; color: #5C4F64"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5C4F64" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>[LOCATION]</p></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 4px 12px; border-radius: 999px; background: #F3E4EC; color: #4F1F54; font-size: 13px; font-weight: 500">[SERVICE]</span><span style="padding: 4px 12px; border-radius: 999px; background: #F3E4EC; color: #4F1F54; font-size: 13px; font-weight: 500">[SERVICE]</span></div>
+<p style="margin: 0; font-size: 14px; color: #5C4F64">Contact number shown after you sign in.</p>
+<a href="#signin" style="display: inline-flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 12px; border: 1.5px solid #6A2C70; color: #6A2C70; font-weight: 600">View profile</a>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E7DAE2; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center; gap: 14px"><div style="width: 56px; height: 56px; border-radius: 50%; background: #D9B8CB; color: #3A1740; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 600">[PHOTO]</div><div><h3 style="margin: 0; font-size: 18px; font-weight: 600">[SALONIST NAME]</h3><p style="margin: 2px 0 0; display: flex; align-items: center; gap: 6px; font-size: 14px; color: #5C4F64"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5C4F64" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>[LOCATION]</p></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 4px 12px; border-radius: 999px; background: #F3E4EC; color: #4F1F54; font-size: 13px; font-weight: 500">[SERVICE]</span><span style="padding: 4px 12px; border-radius: 999px; background: #F3E4EC; color: #4F1F54; font-size: 13px; font-weight: 500">[SERVICE]</span></div>
+<p style="margin: 0; font-size: 14px; color: #5C4F64">Contact number shown after you sign in.</p>
+<a href="#signin" style="display: inline-flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 12px; border: 1.5px solid #6A2C70; color: #6A2C70; font-weight: 600">View profile</a>
+</div>
+</div>
+</section>
+
+<section id="join" style="background: #F3E4EC">
+<div style="max-width: 1180px; margin: 0 auto; padding: 88px 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 1 1 400px; display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #4F1F54">For salonists</p>
+<h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 500; font-size: 40px; line-height: 1.15; color: #1F1626">Let new clients find you.</h2>
+<p style="margin: 0; font-size: 17px; color: #4A3D52">Create a free profile with your name, location and contact number. Clients nearby can discover you, view your hairstyles and book straight into your calendar.</p>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; font-size: 16px; color: #4A3D52">
+<li>Show your best work in your own hairstyle gallery</li>
+<li>Manage bookings and message clients in one place</li>
+<li>Get notified when someone books or writes to you</li>
+</ul>
+</div>
+<div style="flex: 1 1 340px; max-width: 460px; background: #FFFFFF; border: 1px solid #E7DAE2; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 18px">
+<h3 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 500; font-size: 26px">Create your salonist profile</h3>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="sname" style="font-size: 14px; font-weight: 500">Your name or salon name</label><input id="sname" type="text" placeholder="e.g. [YOUR NAME]" style="min-height: 48px; padding: 0 14px; border: 1.5px solid #CDBBC8; border-radius: 12px; font-size: 16px; background: #FFFFFF; color: #1F1626"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="sloc" style="font-size: 14px; font-weight: 500">Location</label><input id="sloc" type="text" placeholder="Town, area or street address" style="min-height: 48px; padding: 0 14px; border: 1.5px solid #CDBBC8; border-radius: 12px; font-size: 16px; background: #FFFFFF; color: #1F1626"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="sphone" style="font-size: 14px; font-weight: 500">Contact number</label><input id="sphone" type="tel" placeholder="[PHONE NUMBER]" style="min-height: 48px; padding: 0 14px; border: 1.5px solid #CDBBC8; border-radius: 12px; font-size: 16px; background: #FFFFFF; color: #1F1626"></div>
+<button type="button" style="min-height: 52px; border: 0; border-radius: 12px; background: #6A2C70; color: #FFFFFF; font-size: 16px; font-weight: 600; cursor: pointer">Join as a salonist</button>
+<p style="margin: 0; font-size: 14px; color: #5C4F64">Your contact number is only shown to signed-in clients.</p>
+</div>
+</div>
+</section>
+
+<section style="background: #1F1626; color: #FFFFFF">
+<div style="max-width: 1180px; margin: 0 auto; padding: 72px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 500; font-size: 36px; line-height: 1.15">Ready for your next look?</h2>
+<p style="margin: 0; font-size: 17px; color: #E3D6E0">Sign in to find a salonist and book today.</p>
+</div>
+<a href="#signin" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 999px; background: #FFFFFF; color: #4F1F54; font-weight: 600">Sign in</a>
+</div>
+</section>
+
+<footer style="background: #1F1626; border-top: 1px solid #3A2B45; color: #CDBBC8; font-size: 14px">
+<div style="max-width: 1180px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px">
+<span>© 2026 Faith’s Salon Booking Website</span>
+<span style="display: flex; gap: 20px"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Contact</a></span>
+</div>
+</footer>
+
+</div>
+</body>
+</html>
